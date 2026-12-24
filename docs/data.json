@@ -20954,9 +20954,14 @@
       "date": "2026-12-23",
       "value": 0.435584,
       "n_stocks": 0
+    },
+    {
+      "date": "2026-12-24",
+      "value": 0.429788,
+      "n_stocks": 0
     }
   ],
-  "updated_at": "2026-12-23 15:07",
+  "updated_at": "2026-12-24 15:02",
   "warning_line": 0.45,
   "key_events": [
     {
